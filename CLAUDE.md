@@ -12,7 +12,8 @@ Landing page de **TIMP Tecnologías**, emprendimiento de 4 personas (trabajo rem
 ## Estructura
 ```
 index.html     Contenido (secciones: hero, ¿Te suena?, servicios, asistente de cobros, cómo trabajamos, preguntas, contacto)
-style.css      Estilos. Colores y fuentes en :root
+style.css      Estilos. Colores y fuentes en :root (la consola usa su propia paleta en .asistente)
+asistente.js   Consolita del costado: responde por palabras clave (lista INTENTS), sin servidor ni IA
 favicon.ico    Ícono (la P con circuitos del logo, fondo navy)
 images/        logo-navy.png, logo-blanco.png, oficina.jpg, comercio.jpg, celular.jpg,
                og-image.jpg (1200x630, vista previa en redes), favicon-32.png, apple-touch-icon.png, icon-512.png
@@ -20,16 +21,21 @@ images/        logo-navy.png, logo-blanco.png, oficina.jpg, comercio.jpg, celula
 Sin frameworks, sin npm, sin build. Mantenerlo así salvo que Tobias pida otra cosa.
 Para verlo local: abrir `index.html` o `npx serve .`
 
-## Marca
+## Marca (manual TIMP, moodboard dic 2026)
 | Token | Valor |
 |---|---|
-| Navy | `#123152` (titulares, logo, fondos oscuros) |
-| Azul acento | `#2E61C0` (botones, palabra destacada "impulsan", íconos) |
-| Azul claro | `#9DB8EC` (detalles sobre fondo navy) |
-| Fondo suave | `#F3F5F8` |
-| Gris texto | `#5B6170` |
+| Navy | `#0A2A4D` (titulares, barra del chat) |
+| Ink | `#020C1D` (fondos oscuros, modo oscuro) |
+| Azul TIMP | `#0077FF` (íconos, detalles, formas grandes) |
+| Azul botones/texto | `#006EEB` (mismo azul, oscurecido para contraste AA con blanco; `#0077FF` da 4.1:1) |
+| Celeste | `#77B5FE` (detalles sobre fondo oscuro) |
+| Celeste pálido | `#C0DDFA` / `#DCEBFC` |
+| Fondo suave | `#F2F7FE` |
+| Gris texto | `#56627A` |
 
-- Tipografía: Montserrat (Google Fonts), titulares 800.
+- Tipografía: Aptos (si está instalada) con Hanken Grotesk de Google Fonts como reemplazo web; titulares 700.
+- Recursos del manual: barrita azul vertical antes de "timp.tecnologias", línea azul horizontal corta, círculos de fondo, etiquetas tipo `ASISTENTE.EXE`, mascota `>_`.
+- Asistente: chat blanco con barra navy, burbujas azules y tipografía mono. Si no sabe la respuesta, ofrece mandar la pregunta por mail (precargada) o por Instagram (se copia al portapapeles; ig.me no permite precargar).
 - Eslogan: "Creamos soluciones que impulsan tu negocio."
 - Pilares: Confianza · Compromiso · Resultados.
 - Nombre siempre "TIMP Tecnologías" (plural, con tilde).
